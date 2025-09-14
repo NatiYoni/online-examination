@@ -145,3 +145,8 @@ java  -cp $CP client.ClientMain
 - Pagination/filtering for exam lists
 - Better role-based screens
 - Packaging with Maven/Gradle for simpler dependency management
+
+## Developers
+- Natnael Yonas
+- Nikodimos Hunegn
+- Mesud Melaku
