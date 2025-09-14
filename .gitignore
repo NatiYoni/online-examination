@@ -1,0 +1,24 @@
+# Java build outputs
+/target/
+/bin/
+/out/
+
+# IDE
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Logs
+*.log
+
+# Local config (do not commit secrets)
+config/application.properties

@@ -1,0 +1,7 @@
+# Local database configuration (do not commit the real file)
+# Copy this file to application.properties and edit values
+# Path: OnlineExaminationSystem/config/application.properties
+
+DB_URL=jdbc:mysql://localhost:3306/online_exam_system?serverTimezone=UTC
+DB_USER=root
+DB_PASS=your_mysql_password_here
